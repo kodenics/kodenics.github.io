@@ -1,0 +1,11 @@
+{
+  "app": "ieally",
+  "versionCode": 82,
+  "versionName": "1.0.82",
+  "minSupportedVersion": 1,
+  "forceUpdate": true,
+  "title": "Ieally 1.0.82",
+  "notes": "Automatic release from main.",
+  "downloadUrl": "https://github.com/kodenics/kodenics.github.io/releases/download/ieally-v1.0.82/Ieally-1.0.82-release.apk",
+  "sha256": "d354a05bf8eef6b9e279d72cc2775e855b356bd140d0b89fd3fd6ab44d4a444f"
+}
